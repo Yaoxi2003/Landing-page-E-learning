@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+body {
+    color: #83869A;
+    font-family: "Outfit", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.5;
+}
+
+/* General Layout */
+.main-grid {
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(1em, 1fr) minmax(0px, 500px) minmax(1em, 1fr);
+}
+
+.main-row { grid-column: 2/-2; }
+
+@media (min-width: 640px) {
+    .main-grid {
+        grid-template-columns: minmax(1em, 1fr) minmax(500px, 900px) minmax(1em, 1fr);
+    }
+}
+@media (min-width: 1024px) {
+    .main-grid {
+        grid-template-columns: minmax(1em, 1fr) minmax(900px, 1300px) minmax(1em, 1fr);
+    }
+}
+
